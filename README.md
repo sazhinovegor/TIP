@@ -30,4 +30,7 @@ https://github.com/sazhinovegor/TIP/tree/985b9b5e973557dc6f5d0d4ab586c6f62a2e872
 https://github.com/sazhinovegor/TIP/tree/main/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%84%961**
 
 
+**Задания для КР 4:
+https://github.com/sazhinovegor/TIP/tree/0facf5c3f27b1ff7c0d7302a941f2f1e3af4f002/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%84%964
+https://github.com/sazhinovegor/TIP/tree/0facf5c3f27b1ff7c0d7302a941f2f1e3af4f002/%D0%9A%D0%A0%204**
 
