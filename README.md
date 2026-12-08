@@ -47,5 +47,5 @@ https://github.com/sazhinovegor/TIP/tree/main/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%
 
 https://github.com/sazhinovegor/TIP/tree/0facf5c3f27b1ff7c0d7302a941f2f1e3af4f002/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%84%964
 
-https://github.com/sazhinovegor/TIP/tree/0facf5c3f27b1ff7c0d7302a941f2f1e3af4f002/%D0%9A%D0%A0%204**
+https://github.com/sazhinovegor/TIP/tree/0facf5c3f27b1ff7c0d7302a941f2f1e3af4f002/%D0%9A%D0%A0%204
 
